@@ -25,3 +25,4 @@
 - [[Building]]
 - [[Known Limitations|Known-Limitations]]
 - [[Credits]]
+- [[License]]

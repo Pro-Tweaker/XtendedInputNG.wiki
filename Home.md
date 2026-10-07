@@ -24,3 +24,6 @@ Based on [xan1242/NFS-XtendedInput](https://github.com/xan1242/NFS-XtendedInput)
 - [[Building]]
 - [[Known Limitations|Known-Limitations]]
 - [[Credits]]
+- [[License]]
+
+> Unofficial fan-made mod, not affiliated with Electronic Arts or Black Box. Provided as is, use at your own risk. Don't use ASI mods on live online services that forbid modification.

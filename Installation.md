@@ -4,6 +4,7 @@
 2. Extract the release package into the game folder. It adds:
    - `scripts/`: the `.asi`, `XtendedInputNG.ini`, `XtendedInputNG.default.ini`, `SDL3.dll`, `nfs_cursor.cur`
    - `GLOBAL/XtendedInputNGButtons.tpk` (the button icons), for MW, Carbon and Pro Street
+   - `LICENSE` (you can delete it, or leave it in the game folder)
 3. Start the game and plug in a controller. If something doesn't work, check `scripts/XtendedInputNG.log`.
 
 ## Tips
