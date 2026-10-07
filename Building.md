@@ -8,7 +8,7 @@ Open `build/XtendedInputNG.sln`, or from a Developer Command Prompt:
 msbuild build/XtendedInputNG.vcxproj -p:Configuration=Release-MW -p:Platform=Win32
 ```
 
-Configurations are `<Debug|Release>-<MW|Carbon|ProStreet|UC|World>`. Everything that differs between them (game define, packaging) is derived from the configuration name in `build/XtendedInputNG.vcxproj`; shared compiler and linker settings live in `build/XtendedInputNG.props`. `build/scripts/build-all.sh` builds every configuration, or the ones you name, and prints one line each.
+Configurations are `<Debug|Release>-<MW|Carbon|ProStreet|UC|World|UG|UG2>`. Everything that differs between them (game define, packaging) is derived from the configuration name in `build/XtendedInputNG.vcxproj`; shared compiler and linker settings live in `build/XtendedInputNG.props`. `build/scripts/build-all.sh` builds every configuration, or the ones you name, and prints one line each.
 
 Output goes to `bin/<configuration>/` and the ready-to-use package (binary, config, SDL3, button TPK) to `dist/<configuration>/`. Building the TPK uses `xnfstpktool`; a copy is bundled in `data/XtendedInputNGButtons/`.
 

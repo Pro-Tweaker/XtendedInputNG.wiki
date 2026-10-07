@@ -1,6 +1,6 @@
 # XtendedInputNG
 
-Native gamepad support for the PC versions of **Need for Speed: Most Wanted, Carbon, Pro Street, Undercover and World (alpha)**: automatic button icons, full rebinding, a restored debug camera and, for Carbon, a right-stick chase camera, rumble and DualSense adaptive triggers.
+Native gamepad support for the PC versions of **Need for Speed: Underground, Underground 2, Most Wanted, Carbon, Pro Street, Undercover and World (alpha)**: automatic button icons, full rebinding, a restored debug camera and, for Carbon, a right-stick chase camera, rumble and DualSense adaptive triggers.
 
 Based on [xan1242/NFS-XtendedInput](https://github.com/xan1242/NFS-XtendedInput). Source, downloads and issues: https://github.com/Pro-Tweaker/XtendedInputNG
 
@@ -17,7 +17,7 @@ Based on [xan1242/NFS-XtendedInput](https://github.com/xan1242/NFS-XtendedInput)
 - [[Carbon Chase Camera|Carbon-Chase-Camera]]
 - [[Rumble]]
 - [[Adaptive Triggers|Adaptive-Triggers]]
-- Event and button names: [[Most Wanted|Event-Reference-MW]], [[Carbon|Event-Reference-Carbon]], [[Pro Street|Event-Reference-ProStreet]], [[Undercover|Event-Reference-UC]], [[World|Event-Reference-World]]
+- Event and button names: [[Underground|Event-Reference-UG]], [[Underground 2|Event-Reference-UG2]], [[Most Wanted|Event-Reference-MW]], [[Carbon|Event-Reference-Carbon]], [[Pro Street|Event-Reference-ProStreet]], [[Undercover|Event-Reference-UC]], [[World|Event-Reference-World]]
 
 ## Project
 
