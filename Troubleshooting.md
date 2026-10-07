@@ -2,6 +2,10 @@
 
 Always start with `scripts/XtendedInputNG.log`: it lists the backend, the detected pads and warnings.
 
+## Widescreen Fix interferes with the gamepad
+
+In ThirteenAG's Widescreen Fix config, set `ImproveGamepadSupport = 0` under `[MISC]` and, on Carbon, `Enable = 0` under `[CAMERA]`.
+
 ## The game won't start, or there is no input at all
 
 - Check that exactly one ASI loader is installed and that no other mod ships a conflicting `dinput8.dll` (a common cause for Pro Street with the generic fix).

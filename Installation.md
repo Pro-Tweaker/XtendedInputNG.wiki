@@ -11,4 +11,4 @@
 - Install the game **outside `Program Files`**. UAC file virtualization can hand the game a stale copy of the INI files there (see [[Troubleshooting]]).
 - Use exactly one ASI loader and make sure no other mod ships a conflicting `dinput8.dll`.
 - Supported: 32-bit game executables. Windows 7 builds have been dropped.
-- Using ThirteenAG's Widescreen Fix on Carbon? Turn its own `[CAMERA] Enable` off, see [[Carbon Chase Camera|Carbon-Chase-Camera]].
+- Using ThirteenAG's Widescreen Fix? In its config, it is better to set `ImproveGamepadSupport = 0` under `[MISC]`, so it doesn't compete with this plugin's gamepad handling. On Carbon also set `Enable = 0` under `[CAMERA]`, see [[Carbon Chase Camera|Carbon-Chase-Camera]].
