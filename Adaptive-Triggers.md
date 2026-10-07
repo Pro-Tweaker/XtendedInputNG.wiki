@@ -1,6 +1,6 @@
 # DualSense adaptive triggers
 
-`[Triggers]` in the INI, all games. With the SDL backend (the default) and a PS5 DualSense, the triggers get a resistance effect while you are racing and switch off in the menus. **Off by default.**
+`[Triggers]` in the INI. The section is in the shipped config of **Most Wanted, Carbon, Pro Street, Undercover and World**. The Underground and Underground 2 configs don't include it yet: the code is built in, so you can copy the section from another game's INI, but it hasn't been checked there. With the SDL backend (the default) and a PS5 DualSense, the triggers get a resistance effect while you are racing and switch off in the menus. **Off by default.**
 
 | Effect | Meaning |
 | --- | --- |
