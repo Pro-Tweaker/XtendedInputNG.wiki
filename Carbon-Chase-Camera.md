@@ -1,0 +1,25 @@
+# Carbon chase camera (right-stick orbit)
+
+`[Camera]` in the Carbon INI. On by default. It follows the approach of [ThirteenAG's Widescreen Fix](https://github.com/ThirteenAG/WidescreenFixesPack/tree/master/source/NFSCarbon.WidescreenFix) but uses this plugin's deadzone and bindings, so **turn the Widescreen Fix's own `[CAMERA] Enable` off**: they can't both run.
+
+| Key | Meaning |
+| --- | --- |
+| `Enable` | `1` on (default), `0` off |
+| `StickLookSensitivity` | degrees per frame (at 60 fps) at full deflection |
+| `ReturnTimeout` / `ReturnSpeed` | idle seconds before the camera swings back behind the car, and how fast |
+| `ReturnOnRelease` | `1` swings back as soon as you let go of the stick (ignores `ReturnTimeout`) |
+| `MouseLook`, `MouseLookSensitivity` | the mouse orbits the camera too; the cursor is hidden and held at the window centre while driving |
+| `StickCurve` | `1` linear, higher values give finer control near the centre of the stick |
+| `PitchMin`, `PitchMax` | vertical limits in degrees relative to the game's own camera (default -30 / 60) |
+| `RecenterOnStickClick` | pressing the right stick snaps the camera back (only when that button has no other binding) |
+| `InvertLook` | invert vertical look |
+| `OnlyAllowHorizontalStickMovement` | left/right only |
+| `Debug` | log the camera mode and stick values once a second |
+
+Axes already bound to a driving action are skipped automatically. With the default bindings the right stick's up/down shifts gears, so only left/right orbits.
+
+It only affects the chase cameras, not hood/cockpit or looking back, and switching camera also recentres it.
+
+## Camera turns by itself with the stick idle
+
+Another mod is usually reading the stick: the Widescreen Fix's own camera uses `RightStickDeadzone` (default 10, far below many pads' resting offset). Raise it or turn its `[CAMERA]` off. For this plugin check `PercentRS` in `[Deadzone]`; the `Deadzones:` line in the log shows what was loaded.
