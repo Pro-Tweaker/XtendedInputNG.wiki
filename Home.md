@@ -2,7 +2,7 @@
 
 Native gamepad support for the PC versions of **Need for Speed: Underground, Underground 2, Most Wanted, Carbon, Pro Street, Undercover and World (alpha)**: automatic button icons, full rebinding, a restored debug camera and, for Carbon and Underground 2, a right-stick chase camera, rumble and DualSense adaptive triggers.
 
-Based on [xan1242/NFS-XtendedInput](https://github.com/xan1242/NFS-XtendedInput). Source, downloads and issues: https://github.com/Pro-Tweaker/XtendedInputNG
+Based on [xan1242/NFS-XtendedInput](https://github.com/xan1242/NFS-XtendedInput) (Most Wanted and newer) and [xan1242/NFSU-XtendedInput](https://github.com/xan1242/NFSU-XtendedInput) (Underground and Underground 2). Source, downloads and issues: https://github.com/Pro-Tweaker/XtendedInputNG
 
 ## Start here
 
