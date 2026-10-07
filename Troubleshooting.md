@@ -4,7 +4,7 @@ Always start with `scripts/XtendedInputNG.log`: it lists the backend, the detect
 
 ## Widescreen Fix interferes with the gamepad
 
-In ThirteenAG's Widescreen Fix config, set `ImproveGamepadSupport = 0` under `[MISC]` and, on Carbon, `Enable = 0` under `[CAMERA]`.
+In ThirteenAG's Widescreen Fix config, set `ImproveGamepadSupport = 0` under `[MISC]` and, on Carbon and Underground 2, `Enable = 0` under `[CAMERA]`.
 
 ## The game won't start, or there is no input at all
 
@@ -22,7 +22,7 @@ A wrapper (Steam Input, DS4Windows) is presenting the same pad as an Xbox contro
 
 ## The camera turns by itself with the stick idle
 
-See [[Carbon Chase Camera|Carbon-Chase-Camera]].
+See [[Chase Camera|Chase-Camera]].
 
 ## LT/RT don't trigger shifting, NOS or menu actions
 

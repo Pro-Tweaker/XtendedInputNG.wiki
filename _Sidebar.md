@@ -8,7 +8,7 @@
 
 **Features**
 - [[Gamepad Backends|Gamepad-Backends]]
-- [[Carbon Chase Camera|Carbon-Chase-Camera]]
+- [[Chase Camera|Chase-Camera]]
 - [[Rumble]]
 - [[Adaptive Triggers|Adaptive-Triggers]]
 

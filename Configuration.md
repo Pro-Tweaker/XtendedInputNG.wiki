@@ -28,7 +28,7 @@ Every action and button name is listed in the event reference for your game: [[U
 
 `[Icons]`: `FirstControlDevice`, `UseDynamicFEngSwitching`, `EnableSplashTakeover`, `ButtonTexFilename`, `ControllerIconMode` (see [[Gamepad Backends|Gamepad-Backends]]).
 
-Feature sections: `[Camera]` ([[Carbon Chase Camera|Carbon-Chase-Camera]]), `[Rumble]` ([[Rumble]]), `[Triggers]` ([[Adaptive Triggers|Adaptive-Triggers]]).
+Feature sections: `[Camera]` ([[Chase Camera|Chase-Camera]]), `[Rumble]` ([[Rumble]]), `[Triggers]` ([[Adaptive Triggers|Adaptive-Triggers]]).
 
 ## Binding tips
 

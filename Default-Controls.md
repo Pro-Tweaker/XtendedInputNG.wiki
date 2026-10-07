@@ -13,7 +13,8 @@ The default mapping follows the Xbox 360 versions of the games. Everything is re
 - Car reset: View/Back
 - Pause/Unpause: Menu/Start
 - SMS/Map/Status/Engage Event: D-Pad
-- **Carbon:** activate crew member: Y; chase camera orbit: Right Stick left/right
+- **Carbon:** activate crew member: Y
+- **Carbon, Underground 2:** chase camera orbit: Right Stick left/right
 - **Pro Street:** clutch: Left shoulder; arrow indicators: D-Pad Up; best line indicators: D-Pad Down; leaderboards: D-Pad Left; minimap: D-Pad Right
 
 On the World Map screen (and only there) the right analog stick moves the mouse cursor and the Left shoulder clicks. With the OS mouse it takes control of it and confines it to the game window.

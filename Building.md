@@ -17,7 +17,7 @@ Output goes to `bin/<configuration>/` and the ready-to-use package (binary, conf
 | Path | Contents |
 | --- | --- |
 | `src/plugin/` | entry point: `Init` (per-game hook/patch table), `Config` (INI loading), `Log`, exported API, shared state |
-| `src/input/` | gamepad backends (`GamepadBackend`, `SDLBackend`), polling (`Controller`), key/button mapping and profiles (`Mapping`), `InputDevice`/`InputMapping`, debug camera, Carbon chase camera, XInput/VK name tables |
+| `src/input/` | gamepad backends (`GamepadBackend`, `SDLBackend`), polling (`Controller`), key/button mapping and profiles (`Mapping`), `InputDevice`/`InputMapping`, debug camera, chase camera, XInput/VK name tables |
 | `src/fe/` | front end (FEng) integration: icon/text swapping, cursor handling, window hooks |
 | `src/game/` | per-game data: addresses and macros (`Definitions.h`), action IDs |
 | `src/pch/` | precompiled header |
