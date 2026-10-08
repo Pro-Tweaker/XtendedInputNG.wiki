@@ -1,6 +1,6 @@
 # Chase camera (right-stick orbit)
 
-`[Camera]` in the Carbon and Underground 2 INI. On by default. It follows the approach of [ThirteenAG's Carbon Widescreen Fix](https://github.com/ThirteenAG/WidescreenFixesPack/tree/master/source/NFSCarbon.WidescreenFix) but uses this plugin's deadzone and bindings, so **turn the Widescreen Fix's own camera off** (`Enable = 0` under `[CAMERA]`): they can't both run. It is also better to set `ImproveGamepadSupport = 0` under `[MISC]` in the Widescreen Fix config.
+`[Camera]` in the Most Wanted, Carbon, Underground and Underground 2 INI. On by default. It follows the approach of ThirteenAG's Widescreen Fixes ([Most Wanted](https://github.com/ThirteenAG/WidescreenFixesPack/tree/master/source/NFSMostWanted.WidescreenFix), [Carbon](https://github.com/ThirteenAG/WidescreenFixesPack/tree/master/source/NFSCarbon.WidescreenFix)) but uses this plugin's deadzone and bindings, so **turn the Widescreen Fix's own camera off** (`Enable = 0` under `[CAMERA]`): they can't both run. It is also better to set `ImproveGamepadSupport = 0` under `[MISC]` in the Widescreen Fix config.
 
 | Key | Meaning |
 | --- | --- |

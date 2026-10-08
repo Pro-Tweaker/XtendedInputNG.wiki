@@ -32,9 +32,9 @@ Make sure you are on a build with the trigger threshold fix, and look at `Percen
 
 Check `ControllerIconMode` and that `GLOBAL/XtendedInputNGButtons.tpk` exists in the game folder. Not every screen reacts to the dynamic icon switching; that is a known limitation.
 
-## Most Wanted crashes in the Controls options menu
+## The Rumble button of the controller page does nothing
 
-That menu is disabled because it crashes the game. Disable the plugin if you need it.
+In Carbon the keyboard shortcut is `4` (the front end button 3, `FRONTENDACTION_BUTTON3`); profiles created before that change still have `R` there, so change it in the profile's `usermap.ini` or delete the file. Clicking the button with the mouse always works.
 
 ## Still stuck?
 

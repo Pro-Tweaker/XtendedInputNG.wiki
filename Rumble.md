@@ -1,11 +1,24 @@
-# Rumble (Carbon, Underground 2)
+# Rumble (Most Wanted, Carbon, Underground, Underground 2)
 
-`[Rumble]` in the Carbon and Underground 2 INI, on either gamepad backend (SDL or XInput). Other games don't have it yet. The two games feed it differently:
+`[Rumble]` in the INI of these games, on either gamepad backend (SDL or XInput). Pro Street, Undercover and World don't have it yet. The games feed it differently:
 
-- **Carbon:** the game has no pad vibration on PC, so the plugin derives it from the player's car while you race.
+- **Most Wanted, Carbon and Underground:** the game has no pad vibration on PC, so the plugin derives it from the player's car while you race.
 - **Underground 2:** the game's own force feedback (the surface, tire slip and bump effects it normally sends to a wheel) drives the pad motors.
 
-Set `Strength = 0` in either game if your pad's motors are weak or you simply don't like it.
+Set `Strength = 0` if your pad's motors are weak or you simply don't like it.
+
+## The Rumble option of the controller page (Most Wanted and Carbon)
+
+The controller page has a **Rumble: On/Off** button (key `4` in Carbon and Most Wanted, or click it). It is the player's own switch, saved in the profile:
+
+- **Off:** the driving rumble stays silent, whatever `[Rumble]` says.
+- **On:** a short buzz tells you it works, and the rumble follows `[Rumble]`.
+
+The PC game only flipped a flag with this button and never vibrated anything; the plugin now acts on it. In Carbon the page only toggled the option when the input device claimed a vibrating pad, which the plugin's device now does.
+
+## Most Wanted
+
+Same keys as Carbon (`Enable`, `Strength`, `Road`, `NOS`, `Impact`, `OnlyWhileRacing`, `Debug`). The player's speed is read from the game's player object (metres per second) and checked against the speedometer; a hit is a loss of more than about 14 m/s per second.
 
 ## Carbon
 
@@ -16,7 +29,7 @@ Set `Strength = 0` in either game if your pad's motors are weak or you simply do
 | `NOS` | stronger rumble while the NOS button is held |
 | `Impact` | a pulse when the car loses speed faster than any braking can |
 | `OnlyWhileRacing` | `0` also vibrates in menus (there is nothing to feel there) |
-| `Debug` | log the speed and every detected impact |
+| `Debug` | log the speed and every detected impact (in Most Wanted the speed is logged in m/s and mph) |
 
 ### How impacts are detected
 

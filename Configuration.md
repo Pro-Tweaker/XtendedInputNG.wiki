@@ -30,6 +30,10 @@ Every action and button name is listed in the event reference for your game: [[U
 
 Feature sections: `[Camera]` ([[Chase Camera|Chase-Camera]]), `[Rumble]` ([[Rumble]]), `[Triggers]` ([[Adaptive Triggers|Adaptive-Triggers]]).
 
+## Changing bindings in the game
+
+The games' own controller pages show and change these bindings: see [[In-Game Remapping|In-Game-Remapping]].
+
 ## Binding tips
 
 - Stick clicks can be written as `XINPUT_GAMEPAD_LEFT_THUMB` / `RIGHT_THUMB` or the aliases `LSB`/`RSB`, `L3`/`R3`, `LS_CLICK`/`RS_CLICK`.

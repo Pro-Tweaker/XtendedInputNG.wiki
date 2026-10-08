@@ -4,6 +4,7 @@
 - [[Installation]]
 - [[Configuration]]
 - [[Default Controls|Default-Controls]]
+- [[In-Game Remapping|In-Game-Remapping]]
 - [[Troubleshooting]]
 
 **Features**

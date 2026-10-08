@@ -67,8 +67,8 @@ Identical to the default game except that the navigation keys no longer control 
 - Car orbit: WASD
 - Button 0: MW 3, Carbon 5, Pro Street 3
 - Button 1: MW 5, Carbon 3, Pro Street 4
-- Button 2: MW T, Pro Street 5
-- Button 3: MW R, Pro Street M
+- Button 2: MW T, Carbon T, Pro Street 5
+- Button 3: MW R, Carbon 4 (the Rumble button of the controller page), Pro Street M
 - Button 4: 2 / Button 5: 1
 - Start: MW 4, Carbon and newer Space
 - Quit game: Q
