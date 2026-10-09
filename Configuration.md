@@ -8,6 +8,8 @@
 | `scripts/XtendedInputNG.default.ini` | default key bindings, copied when a profile is first seen or reset |
 | `scripts/XtendedInputNGMaps/<save name>/XtendedInputNG.usermap.ini` | your bindings, one per save profile |
 
+This is the same in every game. Underground and Underground 2 used to keep their bindings in `XtendedInputNG.ini`; a profile's file now starts from those if they are still there, otherwise from the default file. The profile is the one the game has loaded, so the bindings follow the save you play.
+
 Every action and button name is listed in the event reference for your game: [[Underground|Event-Reference-UG]], [[Underground 2|Event-Reference-UG2]], [[Most Wanted|Event-Reference-MW]], [[Carbon|Event-Reference-Carbon]], [[Pro Street|Event-Reference-ProStreet]], [[Undercover|Event-Reference-UC]], [[World|Event-Reference-World]].
 
 ## Deadzones and thresholds

@@ -1,15 +1,15 @@
-# Rumble (Most Wanted, Carbon, Underground, Underground 2)
+# Rumble (Most Wanted, Carbon, Pro Street, Underground, Underground 2)
 
-`[Rumble]` in the INI of these games, on either gamepad backend (SDL or XInput). Pro Street, Undercover and World don't have it yet. The games feed it differently:
+`[Rumble]` in the INI of these games, on either gamepad backend (SDL or XInput). Undercover and World don't have it yet. The games feed it differently:
 
-- **Most Wanted, Carbon and Underground:** the game has no pad vibration on PC, so the plugin derives it from the player's car while you race.
+- **Most Wanted, Carbon, Pro Street and Underground:** the game has no pad vibration on PC (Pro Street's force feedback code only drives wheels), so the plugin derives it from the player's car while you race.
 - **Underground 2:** the game's own force feedback (the surface, tire slip and bump effects it normally sends to a wheel) drives the pad motors.
 
 Set `Strength = 0` if your pad's motors are weak or you simply don't like it.
 
-## The Rumble option of the controller page (Most Wanted and Carbon)
+## The Rumble option of the controller page (Most Wanted, Carbon and Pro Street)
 
-The controller page has a **Rumble: On/Off** button (key `4` in Carbon and Most Wanted, or click it). It is the player's own switch, saved in the profile:
+The controller page has a **Rumble: On/Off** button (key `4` in Carbon, Most Wanted and Pro Street, or click it). It is the player's own switch, saved in the profile:
 
 - **Off:** the driving rumble stays silent, whatever `[Rumble]` says.
 - **On:** a short buzz tells you it works, and the rumble follows `[Rumble]`.

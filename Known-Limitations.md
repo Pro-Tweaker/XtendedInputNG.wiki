@@ -1,7 +1,9 @@
 # Known limitations
 
 - The plugin disables the game's DirectInput initialization, so wheels and other DirectInput-only devices are not supported.
-- Rumble exists for Most Wanted, Carbon, Underground and Underground 2. Most Wanted, Carbon and Underground have none of their own on PC, so it is derived from the car; Underground 2 reuses the game's force feedback effects. Pro Street, Undercover and World have none yet.
-- The Rumble option of the controller page only gates the rumble in Most Wanted and Carbon.
+- Rumble exists for Most Wanted, Carbon, Pro Street, Underground and Underground 2. Most Wanted, Carbon, Pro Street and Underground have none of their own on PC, so it is derived from the car; Underground 2 reuses the game's force feedback effects. Undercover and World have none yet.
+- The Rumble option of the controller page gates the rumble in Most Wanted, Carbon and Pro Street only.
+- **Pro Street:** the Rumble button of the controller page shows only its value ("On"), without the "Rumble:" caption. The language file has the text but the PC page doesn't use it.
+- **Pro Street:** the plugin's fixed addresses are for the 1.1 retail executable (the one that the Booster Pack patch produces). Other builds, such as the 1.0 exe or a repacked or no-DVD one, can crash or misbehave.
 - Adaptive trigger effects are static; they don't react to the game.
 - Some screens don't react to the dynamic icon switching, and a few have missing strings or icons. See the [issue tracker](https://github.com/Pro-Tweaker/XtendedInputNG/issues) for the list.
