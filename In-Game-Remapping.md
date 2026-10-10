@@ -8,6 +8,7 @@ The games' own controller pages work with the plugin: they show the bindings of 
 | Carbon | Options > Controller config | keyboard and pad pages, Primary and Secondary columns, Defaults, Clear |
 | Pro Street | the controller options page | keyboard and pad |
 | Underground, Underground 2 | Options > Controls | keyboard and pad pages (Underground 2 checked: capture starts and waits for the button) |
+| Undercover | the Controller page of the options (Apt/Flash) | keyboard and pad pages (LT/RT switch), Primary and Secondary, Defaults, Clear; see [[Undercover]] |
 
 ## Using it
 
@@ -15,10 +16,11 @@ The games' own controller pages work with the plugin: they show the bindings of 
 - **Clear** empties the cell, **Defaults** rebuilds the profile's bindings from `XtendedInputNG.default.ini`.
 - A key or button that is already used by another action is taken away from it.
 - The pad can be the Primary or the Secondary binding of an action, independently of the keyboard.
-- **Rumble: On/Off** (Most Wanted and Carbon): see [[Rumble]].
+- **Rumble: On/Off** (Most Wanted and Carbon): see [[Rumble]]. Undercover has its own Vibration option in the game's options, which the rumble follows too.
 
 ## Notes
 
 - In Carbon the Rumble button listens to `FRONTENDACTION_BUTTON3`, which defaults to the key `4`.
 - A very short tap can be missed while it waits for a key: press it as you normally would.
 - Only the actions the page lists are rebound there; the rest stay in the INI ([[Configuration]]).
+- **Undercover:** the "press a button or cancel" prompt stays until you press something (no timer); selecting the cell again or Esc cancels.

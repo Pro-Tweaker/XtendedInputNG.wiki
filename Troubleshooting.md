@@ -36,6 +36,18 @@ Check `ControllerIconMode` and that `GLOBAL/XtendedInputNGButtons.tpk` exists in
 
 In Carbon the keyboard shortcut is `4` (the front end button 3, `FRONTENDACTION_BUTTON3`); profiles created before that change still have `R` there, so change it in the profile's `usermap.ini` or delete the file. Clicking the button with the mouse always works.
 
+## Undercover: nothing happens
+
+The log says `this is not nfs.exe 1.1.2.1 ... nothing is patched` when the executable is another build: the plugin only supports the last official patch. See [[Undercover]].
+
+## Undercover: the menu hints are still keyboard keys
+
+Check that `scripts/XtendedInputNGButtons/<set>.tpk` exists (the log says `UndercoverGlyphs: loading ...` or that the file is not found) and that `Enable = 1` in `[Icons]`. The icons are chosen with `ControllerIconMode` (0 to 4) and need a game restart.
+
+## Undercover: no rumble
+
+Rumble only runs while racing, with `[Rumble] Enable = 1`, `Strength` above 0 and the game's **Vibration** option On (Main > Vibration); it stops while the game is paused unless `OnlyWhileRacing = 0`. Set `Debug = 1` to log the speed and detected impacts once a second.
+
 ## Still stuck?
 
 Open an [issue](https://github.com/Pro-Tweaker/XtendedInputNG/issues) with your game and version, the backend, your pad model and the log file.

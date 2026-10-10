@@ -28,3 +28,5 @@ hides virtual Xbox 360 pads (what Steam Input and DS4Windows create) while the r
 | `3` | PS3 |
 | `4` | Switch |
 | `5` | Xbox 360 (MW) |
+
+Undercover reads `0`..`4` (`2` and `5` both give the Xbox 360 set); the icons are the glyph packs of `scripts/XtendedInputNGButtons`, see [[Undercover]].
