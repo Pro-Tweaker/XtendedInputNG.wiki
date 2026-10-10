@@ -13,6 +13,8 @@
 - [[Rumble]]
 - [[Adaptive Triggers|Adaptive-Triggers]]
 - [[Undercover]]
+- [[SHIFT]]
+- [[SHIFT 2|SHIFT-2]]
 
 **Event reference**
 - [[Underground|Event-Reference-UG]]
